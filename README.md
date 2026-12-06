@@ -1,7 +1,7 @@
 # Amber DeNeal
 
-**Sr. Manager, Performance Assurance — Verizon Wireline Operations**
-Moving into cloud and AI engineering, and building in public while I do it.
+**Cloud and AI engineering across AWS and Google Cloud.**
+Building in public, with a real application behind every certification.
 
 Thanks for stopping by. Here's the short version: I learn by doing. Every
 certification on my study plan has a real build attached to it, so what's in these
@@ -167,4 +167,4 @@ that's what the READMEs explain, including the decisions that turned out wrong.
 ---
 
 Always glad to talk cloud architecture, multi-cloud tradeoffs, or what it actually
-takes to move from managing technical programs to building them. Have a great day!
+takes to go from studying this to shipping it. Have a great day!
